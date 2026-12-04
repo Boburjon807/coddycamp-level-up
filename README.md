@@ -1,11 +1,11 @@
-# CODDYCAMP: LEVEL UP
+# CODDYCAMP — Parallax
 
-O‘yin uslubidagi parallax-sayt — CoddyCamp IT akademiyasi haqida.
-Параллакс-сайт в игровом стиле про IT-академию CoddyCamp.
+Interaktiv 3D parallax-hikoya CoddyCamp IT akademiyasi haqida.
+Интерактивная 3D параллакс-история про IT-академию CoddyCamp.
 
-- Ko‘p qatlamli piksel-shahar parallaxi (scroll + sichqoncha)
-- Akademiyaga yo‘l videosi CODDY·BOY o‘yin konsolida — scroll bilan kadrma-kadr
-- XP / LEVEL tizimi, COIN yig‘ish (bosing!), kurslar kartalari, xarita-level, chat-sharhlar
-- GSAP ScrollTrigger + Lenis, UZ / RU
+- Three.js: yulduzlar, “CoddyPlanet”, kurslarning 3D-yo‘ldoshlari (robot, dizayn, kod), COIN tanga
+- Scroll-scrub: akademiyaga kirish videosi kadrlar ketma-ketligi sifatida
+- GSAP ScrollTrigger + Lenis smooth scroll, HUD telemetriya, UZ / RU
+- Ekranni bosing — COIN yig‘ing!
 
-Statik sayt — build kerak emas (GitHub Pages).
+Statik sayt — build kerak emas. `index.html` ni istalgan statik serverda oching (GitHub Pages).

@@ -1,11 +1,12 @@
-# CODDYCAMP — Parallax
+# CODDYCAMP — Kelajak kodi (3D parallax)
 
-Interaktiv 3D parallax-hikoya CoddyCamp IT akademiyasi haqida.
-Интерактивная 3D параллакс-история про IT-академию CoddyCamp.
+A cinematic, scroll-driven concept site about the CoddyCamp IT academy (Tashkent).
 
-- Three.js: yulduzlar, “CoddyPlanet”, kurslarning 3D-yo‘ldoshlari (robot, dizayn, kod), COIN tanga
-- Scroll-scrub: akademiyaga kirish videosi kadrlar ketma-ketligi sifatida
-- GSAP ScrollTrigger + Lenis smooth scroll, HUD telemetriya, UZ / RU
-- Ekranni bosing — COIN yig‘ing!
+- Three.js particle cloud (9 000 points) that changes shape for each section: logo → sphere → ring → tunnel → robot → knot → cube → galaxy → stars
+- A scroll-scrubbed video walk from the street into the academy (300 frames) that grows to full screen at the end
+- GSAP ScrollTrigger + Lenis smooth scrolling, a magnetic CTA orb, a bento grid, a branch map
+- UZ / RU language switch
 
-Statik sayt — build kerak emas. `index.html` ni istalgan statik serverda oching (GitHub Pages).
+Live: https://boburjon807.github.io/coddycamp-level-up/
+
+Official site: https://coddycamp.uz
